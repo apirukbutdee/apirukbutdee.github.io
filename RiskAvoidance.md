@@ -30,7 +30,7 @@ Risk avoidance = การหลีกเลี่ยงความเสี่
 
 ถ้าบอกได้ว่าจะนำไปใช้ในเอกสารแบบไหน เช่น รายงานธุรกิจ งานวิชาการ หรือบทสนทนาทั่วไป ผมจะช่วยเลือกคำที่เป็นธรรมชาติที่สุดให้ครับ
 
-If you tell me the context (business document, academic paper, casual conversation), I can suggest the most natural phrasing.
+
 
 ## 2. ตัวอย่าง 
 
