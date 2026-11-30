@@ -1,6 +1,6 @@
 
 
-# Risk Avoidance
+# Risk-Avoidance
 
 ## คำนิยามจาก CISSP
 
