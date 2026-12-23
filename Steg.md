@@ -1,8 +1,7 @@
 # Merry X'mas and Happy NY 2027
 
-# Merry X'mas and Happy NY 2027
 
-![Merry X'mas and Happy NY 2027](./751717063-651f80cd-db0a-4684-bdc1-c6b6b2065a12)
+![Merry X'mas and Happy NY 2027](751717063-651f80cd-db0a-4684-bdc1-c6b6b2065a12.png)
 
 ขอให้ปี 2027 เป็นปีที่เต็มไปด้วยความสุข  
 รอยยิ้ม ความสำเร็จ และขอให้ทุกคนได้พบเจอแต่สิ่งดี ๆ ตลอดทั้งปี
